@@ -1,0 +1,1 @@
+Test Wiki page for Azure functions
